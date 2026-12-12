@@ -1,0 +1,15 @@
+{
+  "cubeclient.auction.title": "Neue Auktion",
+  "cubeclient.auction.choose_item": "Item aus dem Inventar wählen",
+  "cubeclient.auction.duration": "Dauer",
+  "cubeclient.auction.show3d": "Item in 3D in der Welt anzeigen",
+  "cubeclient.auction.placement.follow": "Position: schwebt vor dir",
+  "cubeclient.auction.placement.stay": "Position: bleibt am Startpunkt",
+  "cubeclient.auction.start": "Auktion starten",
+  "cubeclient.auction.cancel": "Abbrechen",
+  "cubeclient.auction.none_selected": "Kein Item gewählt",
+  "cubeclient.auction.selected": "Gewählt: %s x%s",
+  "cubeclient.auction.error.pick": "Wähle zuerst ein Item.",
+  "key.cubeclient.menu": "Menü öffnen",
+  "key.category.cubeclient.main": "CuBe Client"
+}

@@ -1,0 +1,15 @@
+{
+  "cubeclient.auction.title": "New auction",
+  "cubeclient.auction.choose_item": "Pick an item from your inventory",
+  "cubeclient.auction.duration": "Duration",
+  "cubeclient.auction.show3d": "Show the item in 3D in the world",
+  "cubeclient.auction.placement.follow": "Position: floats in front of you",
+  "cubeclient.auction.placement.stay": "Position: stays where you started",
+  "cubeclient.auction.start": "Start auction",
+  "cubeclient.auction.cancel": "Cancel",
+  "cubeclient.auction.none_selected": "No item selected",
+  "cubeclient.auction.selected": "Selected: %s x%s",
+  "cubeclient.auction.error.pick": "Pick an item first.",
+  "key.cubeclient.menu": "Open menu",
+  "key.category.cubeclient.main": "CuBe Client"
+}

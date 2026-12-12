@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "cubeclient",
+  "version": "${version}",
+  "name": "CuBe Client",
+  "description": "Modular Fabric client: ClickGUI, HUD, cosmetics, emotes, name tags, creator program, FPS optimizer.",
+  "authors": ["CuBe"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.cube.client.CubeClient"]
+  },
+  "suggests": {
+    "cubecleaners_auction": ">=1.0.1"
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
